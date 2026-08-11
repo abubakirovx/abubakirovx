@@ -46,6 +46,29 @@ when it breaks.**
 <img src="https://skillicons.dev/icons?i=html,css,bootstrap,materialui,js,ts,react,nextjs,nodejs,express,nestjs,python,django,flask" />
 </p>
 
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=abubakirovx&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=abubakirovx&theme=tokyonight&hide_border=true" />
+
+</div>
+
+### WHAT I AM PRACICING !
+
+```text
+🏗️ Modular Architecture
+🔐 Authentication
+🛡️ Authorization
+📡 REST API Design
+🗃️ Database Modeling
+🔄 State Management
+⚡ Async Programming
+🧩 Service / Controller Architecture
+🐛 Debugging & Error Handling
+```
 ### Main Stack
 
 ```text
